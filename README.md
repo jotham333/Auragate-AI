@@ -106,26 +106,24 @@ Manual Review Queue
 │                          # and confidence score gatekeeping.
 └── README.md              # Technical system documentation
 
+```
 ---
 
-🛠️ Tech Stack
-1. Workflow Automation: n8n (Advanced Node Orchestration)
+# 🛠️ Tech Stack
 
-2. AI Processing: OpenAI API (Advanced Chat Agent Engine)
+- **Workflow Automation:** n8n  
+- **AI Processing:** OpenAI API  
+- **Backend Logic:** JavaScript / Node.js  
+- **CRM Integration:** HubSpot REST API  
+- **Error Queue & Review Layer:** Google Sheets API  
 
-3. Backend Logic: JavaScript / Node.js (Sandboxed Code Execution Engine)
+---
 
-4. CRM Integration: HubSpot REST API
+# 🎯 System Objectives
 
-5. Error Queue & Review Layer: Google Sheets API
+- Reduce manual lead-processing overhead  
+- Eliminate malformed CRM records  
+- Improve speed-to-lead response time  
+- Preserve relational CRM integrity  
+- Create a fault-tolerant automation workflow 
 
-🎯 System Objectives
-1. Reduce manual lead-processing overhead
-
-2. Eliminate malformed CRM records
-
-3. Improve speed-to-lead response time
-
-4. Preserve relational CRM integrity
-
-5. Create a fault-tolerant automation workflow
