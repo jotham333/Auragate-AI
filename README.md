@@ -99,8 +99,6 @@ Manual Review Queue
 
 # 📂 Repository Structure
 
-# 📂 Repository Structure
-
 ```text
 ├── workflow.json          # Complete production n8n pipeline blueprint
 ├── DataValidator.js       # Core middleware script running inside the n8n Code Node
@@ -110,20 +108,24 @@ Manual Review Queue
 
 ---
 
-# 🛠️ Tech Stack
+🛠️ Tech Stack
+1. Workflow Automation: n8n (Advanced Node Orchestration)
 
-- **Workflow Automation:** n8n  
-- **AI Processing:** OpenAI API  
-- **Backend Logic:** JavaScript / Node.js  
-- **CRM Integration:** HubSpot REST API  
-- **Error Queue & Review Layer:** Google Sheets API  
+2. AI Processing: OpenAI API (Advanced Chat Agent Engine)
 
----
+3. Backend Logic: JavaScript / Node.js (Sandboxed Code Execution Engine)
 
-# 🎯 System Objectives
+4. CRM Integration: HubSpot REST API
 
-- Reduce manual lead-processing overhead  
-- Eliminate malformed CRM records  
-- Improve speed-to-lead response time  
-- Preserve relational CRM integrity  
-- Create a fault-tolerant automation workflow  
+5. Error Queue & Review Layer: Google Sheets API
+
+🎯 System Objectives
+1. Reduce manual lead-processing overhead
+
+2. Eliminate malformed CRM records
+
+3. Improve speed-to-lead response time
+
+4. Preserve relational CRM integrity
+
+5. Create a fault-tolerant automation workflow
